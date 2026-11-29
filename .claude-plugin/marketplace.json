@@ -1,0 +1,14 @@
+{
+  "name": "fastflow",
+  "owner": { "name": "FastFlow AI", "email": "support@fastflow.ai" },
+  "metadata": {
+    "description": "Draft, schedule and review social posts through FastFlow from your coding assistant."
+  },
+  "plugins": [
+    {
+      "name": "fastflow",
+      "source": "./",
+      "description": "The FastFlow skill and connector: drafts in your brand voice for seven networks, a free slot for each, and an approval queue. Nothing is published until you approve it."
+    }
+  ]
+}

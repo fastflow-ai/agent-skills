@@ -1,0 +1,25 @@
+{
+  "name": "fastflow",
+  "version": "0.1.0",
+  "description": "Draft, schedule and review social posts through FastFlow. Nothing is published until you approve it.",
+  "author": {
+    "name": "FastFlow AI",
+    "email": "support@fastflow.ai",
+    "url": "https://fastflow.ai"
+  },
+  "homepage": "https://fastflow.ai/en/agents/",
+  "repository": "https://github.com/fastflow-ai/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "mcp",
+    "threads",
+    "linkedin",
+    "youtube"
+  ],
+  "documentationUrl": "https://fastflow.ai/en/agents/",
+  "supportUrl": "mailto:support@fastflow.ai",
+  "privacyPolicyUrl": "https://fastflow.ai/en/privacy/",
+  "termsOfServiceUrl": "https://fastflow.ai/en/terms/"
+}

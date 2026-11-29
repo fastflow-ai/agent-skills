@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fastflow": {
+      "type": "http",
+      "url": "https://api.fastflow.ai/api/mcp/skill/"
+    }
+  }
+}
